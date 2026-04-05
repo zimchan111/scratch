@@ -1,0 +1,11 @@
+[package]
+name = "clurp_scratch"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clurp = { path = "../clurp" }
+
+[[bin]]
+name = "clurp_scratch"
+path = "src/main.rs"

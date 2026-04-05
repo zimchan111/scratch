@@ -1,0 +1,7 @@
+[workspace]
+members = [
+    "crates/clurp",
+    "crates/clurp_macros",
+    "crates/clurp_scratch",
+]
+resolver = "2"
