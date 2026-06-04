@@ -1,0 +1,8 @@
+[package]
+name = "test-clurp-github"
+version = "0.1.0"
+edition = "2024"
+default-run = "quickstart"
+
+[dependencies]
+clurp = { git = "https://github.com/zimchan111/scratch.git", package = "clurp", branch = "clurp-preview-1" }
