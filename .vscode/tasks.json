@@ -1,0 +1,45 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "scratch_vsc_extension: watch",
+      "dependsOn": [
+        "scratch_vsc_extension: watch:tsc",
+        "scratch_vsc_extension: watch:esbuild"
+      ],
+      "presentation": {
+        "reveal": "never"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      }
+    },
+    {
+      "type": "npm",
+      "script": "watch:esbuild",
+      "path": "scratch_vsc_extension",
+      "group": "build",
+      "problemMatcher": "$esbuild-watch",
+      "isBackground": true,
+      "label": "scratch_vsc_extension: watch:esbuild",
+      "presentation": {
+        "group": "scratch_vsc_extension-watch",
+        "reveal": "never"
+      }
+    },
+    {
+      "type": "npm",
+      "script": "watch:tsc",
+      "path": "scratch_vsc_extension",
+      "group": "build",
+      "problemMatcher": "$tsc-watch",
+      "isBackground": true,
+      "label": "scratch_vsc_extension: watch:tsc",
+      "presentation": {
+        "group": "scratch_vsc_extension-watch",
+        "reveal": "never"
+      }
+    }
+  ]
+}

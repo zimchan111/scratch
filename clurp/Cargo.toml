@@ -1,0 +1,9 @@
+[package]
+name = "clurp"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+clurp_macros = { path = "../clurp_macros" }
+clurp_core = { path = "../clurp_core" }
+inventory = "0.3.24"

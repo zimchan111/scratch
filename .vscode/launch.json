@@ -1,0 +1,18 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    
+    {
+      "name": "Run clurplens Extension",
+      "type": "extensionHost",
+      "request": "launch",
+      "args": [
+        "--extensionDevelopmentPath=${workspaceFolder}/scratch_vsc_extension"
+      ],
+      "outFiles": [
+        "${workspaceFolder}/scratch_vsc_extension/dist/**/*.js"
+      ],
+      "preLaunchTask": "scratch_vsc_extension: watch"
+    }
+  ]
+}

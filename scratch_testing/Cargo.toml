@@ -1,0 +1,11 @@
+[package]
+name = "test_scratch"
+version = "0.1.0"
+edition = "2024"
+default-run = "quickstart"
+
+[dependencies]
+clurp = { path = "../clurp" }
+prettyplease = "0.2.37"
+quote = "1.0.45"
+syn = { version = "2.0.117", features = ["full"] }

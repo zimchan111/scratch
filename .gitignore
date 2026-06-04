@@ -1,0 +1,8 @@
+target/
+
+# scratch_vsc_extension generated files
+scratch_vsc_extension/node_modules/
+scratch_vsc_extension/dist/
+scratch_vsc_extension/out/
+scratch_vsc_extension/.vscode-test/
+scratch_vsc_extension/.vscode-test.mjs

@@ -1,0 +1,3 @@
+[workspace]
+resolver = "3"
+members = ["clurp", "clurp_core", "clurp_macros", "scratch_testing" ]
